@@ -1,0 +1,79 @@
+{
+  "name": "bb-plugin-quick-replies",
+  "version": "0.1.0",
+  "description": "Tap a suggested reply instead of typing: buttons above the message box offer the 3–5 answers you would most likely send next.",
+  "license": "MIT",
+  "author": "nerdgirl",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nerdgirl/bb-plugin-quick-replies.git"
+  },
+  "homepage": "https://github.com/nerdgirl/bb-plugin-quick-replies#readme",
+  "bugs": {
+    "url": "https://github.com/nerdgirl/bb-plugin-quick-replies/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "quick-replies",
+    "suggested-replies",
+    "shortcuts",
+    "composer",
+    "mobile"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Quick Replies",
+    "description": "Tap a suggested reply instead of typing: buttons above the message box offer the 3–5 answers you would most likely send next.",
+    "branding": {
+      "icon": "Zap"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "bbMarketplace": {
+    "category": "thread-content",
+    "secondaryCategories": [
+      "utilities"
+    ],
+    "screenshots": [
+      "./screenshots/buttons-desktop.png",
+      "./screenshots/buttons-phone.png",
+      "./screenshots/settings.png"
+    ]
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "better-sqlite3": "^13.2.0",
+    "clsx": "^2.1.1",
+    "cron-parser": "^5.10.7",
+    "hono": "^4.13.27",
+    "tailwind-merge": "^3.7.3",
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "server.ts",
+    "app.tsx",
+    "components",
+    "lib",
+    "tsconfig.json",
+    "dist/**/*.js",
+    "dist/**/*.css",
+    "dist/**/*.json",
+    "screenshots",
+    "PLUGIN_OVERVIEW.md",
+    "README.md",
+    "LICENSE"
+  ]
+}
